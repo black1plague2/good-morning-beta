@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", "Mangal", sans-serif;
+  background: #fff7e7;
+  color: #42162c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-size: 1.125rem; line-height: 1.5; }
+main { position: relative; width: min(100% - 2rem, 29rem); margin: auto; padding-block: 1.3rem 2rem; overflow-wrap: anywhere; }
+header { margin-bottom: 1rem; }
+h1 { margin: 0; line-height: 1.16; font-size: 2rem; }
+h1 span + span { font-size: .64em; margin-top: .16rem; }
+h2 { font-size: 1.35rem; margin: 0 0 .65rem; }
+h2 span + span { font-size: .86em; }
+.notice { margin: .8rem 0 0; padding: .6rem .75rem; background: #f6e7ee; border-radius: .45rem; }
+.empty { padding: 1.65rem 1rem; margin: 0 0 1.2rem; background: #fff; border: 1px solid #d8bba7; border-radius: .6rem; }
+figure { margin: 0 0 1.25rem; }
+img { display: block; width: 100%; height: auto; border-radius: .55rem; }
+figcaption { padding: .65rem .75rem; background: #fff; border-radius: .55rem; }
+figcaption span { margin-block: .16rem; }
+span[lang] { display: block; }
+.press { display: grid; gap: .7rem; }
+button {
+  font-family: inherit; font-weight: 800; cursor: pointer; color: #42162c; background: #fff;
+  text-align: start; border: 2px solid currentColor; border-radius: .75rem;
+}
+:focus-visible { outline: 3px solid #6322a4; outline-offset: 4px; }
+.press button {
+  position: relative; display: flex; align-items: center; width: 100%; gap: .7rem;
+  padding: .45rem .75rem .56rem; min-height: 88px; line-height: 1.15; font-size: 28px;
+  box-shadow: inset 0 3px #ffffff94, 0 3px 0 #42162c;
+}
+.press button span[lang="en"] { font-size: 28px; }
+.press button > span:last-child { min-width: 0; }
+.press button:active { transform: translateY(2px); }
+.press button:disabled { opacity: .62; cursor: default; }
+.icon { width: 1.3em; text-align: center; font-size: 1.12em; flex-shrink: 0; }
+.eat { background: linear-gradient(#ffdf63, #f5a520); }
+.proud { background: linear-gradient(#a4f2a2, #58c477); }
+.call { background: linear-gradient(#bfefff, #77c4fa); }
+.feedback { font-weight: 800; padding: .65rem .75rem; background: #f6e7ee; border-radius: .45rem; margin-bottom: .65rem; }
+.undo { padding: .5rem .75rem; min-height: 3.5rem; font-size: 1.2rem; width: 100%; }
+.small { font-size: 1rem; margin-block: .65rem 1rem; }
+.petals { pointer-events: none; position: absolute; inset: 0; overflow: hidden; }
+.petals i {
+  position: absolute; top: 1em; left: 17%; display: block; width: 13px; height: 21px;
+  border-radius: 80% 30% 70% 45%; background: #e83278;
+  animation: fall 2.8s ease-out both; transform: rotate(-12deg);
+}
+.petals i:nth-child(2n) { left: 75%; background: #ee5c94; animation-delay: .14s; }
+.petals i:nth-child(3n) { left: 54%; animation-delay: .27s; }
+.petals i:nth-child(5n) { left: 31%; animation-delay: .33s; }
+@keyframes fall { from { opacity: .85; transform: translateY(-2rem) rotate(-12deg); } to { opacity: 0; transform: translateY(24rem) rotate(92deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .petals { display: none; }
+  .press button:active { transform: none; }
+}
+/* The picture shows these words already. Keep them for screen readers. */
+figcaption { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+figure { position: relative; }

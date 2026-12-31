@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-isolation=none --test-concurrency=1 test/*.test.js",
+    "samples": "node tools/render-samples.js",
+    "start": "node src/server/index.js",
+    "morning": "node tools/run-morning.js"
+  }
+}

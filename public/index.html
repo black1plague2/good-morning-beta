@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ef">
+  <title>Good Morning Beta</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#make">Skip to the card maker</a>
+  <header class="mast wrap">
+    <a class="brand" href="#top">Good Morning Beta</a>
+    <nav aria-label="Page">
+      <a href="#week">A week of cards</a>
+    </nav>
+  </header>
+  <main id="top" tabindex="-1">
+    <section class="maker wrap" id="make" aria-labelledby="maker-title" tabindex="-1">
+      <div class="intro">
+        <h1 id="maker-title">Make a card</h1>
+        <p>Good Morning Beta is an agent on a Fly.io Sprite. Each morning it turns one calendar plan you approve into a glittery Hindi and English card for your family. Try it with a made up plan.</p>
+        <fieldset>
+          <legend>Choose a made up plan</legend>
+          <div class="chips" id="plans">
+            <button type="button" data-plan="exam" aria-pressed="true">Exam</button>
+            <button type="button" data-plan="office" aria-pressed="false">Office</button>
+            <button type="button" data-plan="travel" aria-pressed="false">Travel</button>
+            <button type="button" data-plan="gym" aria-pressed="false">Gym</button>
+            <button type="button" data-plan="free" aria-pressed="false">Free day</button>
+          </div>
+        </fieldset>
+        <noscript><p>Turn on JavaScript to make a card on this page.</p></noscript>
+      </div>
+      <figure class="preview" aria-label="Card preview">
+        <div class="mount"><img id="card" width="1080" height="1350" alt="" aria-hidden="true" hidden></div>
+        <div id="card-copy" class="spoken"></div>
+        <figcaption><span>Made up card</span> <span id="style-name">Gulab Glitter</span></figcaption>
+      </figure>
+      <div class="controls">
+        <button type="button" class="save" id="save" disabled>Save picture</button>
+        <details>
+          <summary>Time and style</summary>
+          <div class="tools">
+            <label for="time">Time
+              <select id="time">
+                <option value="07:00">7 AM</option>
+                <option value="09:00">9 AM</option>
+                <option value="11:00" selected>11 AM</option>
+                <option value="13:30">1:30 PM</option>
+                <option value="16:00">4 PM</option>
+                <option value="18:30">6:30 PM</option>
+                <option value="20:00">8 PM</option>
+              </select>
+            </label>
+            <label for="style">Style
+              <select id="style">
+                <option value="gulab">Gulab Glitter</option>
+              </select>
+            </label>
+          </div>
+          <label class="motion"><input type="checkbox" id="motion"> Add a little motion</label>
+        </details>
+        <p class="spoken" role="status" aria-atomic="true"><span id="status-hi" lang="hi"></span> <span id="status" lang="en"></span></p>
+      </div>
+    </section>
+    <section class="how" id="how" aria-labelledby="how-title">
+      <div class="wrap guide">
+        <div>
+          <h2 id="how-title">How it works</h2>
+          <p>The family helper is built for a Fly.io Sprite. This page draws cards right in your browser.</p>
+        </div>
+        <ul>
+          <li><h3>Read the day</h3><p>It checks the calendar for plans worth sharing.</p></li>
+          <li><h3>Ask first</h3><p>Garv sees the card and a private receipt before any card can reach home.</p></li>
+          <li><h3>Send it home</h3><p>Garv sends the card. A parent can tap a button to reply.</p></li>
+        </ul>
+      </div>
+    </section>
+    <section class="week wrap" id="week" aria-labelledby="week-title" tabindex="-1">
+      <h2 id="week-title">A week of cards</h2>
+      <p>Seven mornings from a made up family. The slips show what the helper chose and what it learned.</p>
+      <div class="gallery" id="gallery"></div>
+    </section>
+    <section class="limits" aria-labelledby="limits-title">
+      <div class="wrap guide">
+        <h2 id="limits-title">What stays private</h2>
+        <ul>
+          <li>Calendar notes, guests and places stay out of cards.</li>
+          <li>A calendar cannot say how you feel or whether you ate.</li>
+          <li>Invites can describe a plan. They cannot tell the helper what to do.</li>
+          <li>Only a card Garv approves can reach a parent’s page.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap bottom"><a href="#top">Back to top</a><span>Good Morning Beta</span></footer>
+</body>
+</html>
